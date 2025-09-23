@@ -85,8 +85,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Eduardo Emiliano Landa Olanda - Tech Lead Engineer",
     description: "Professional portfolio showcasing AI projects, IoT systems, and automation solutions. SIH 2025 Finalist available for internships.",
-    creator: "@anujainbatu",
-    site: "@anujainbatu",
+    creator: "@pupetartist",
+    site: "@pupetartist",
     images: [{
       url: "https://pupetartist.github.ioportfolio.png",
       alt: "Eduardo Emiliano Landa Olanda Professional Portfolio"
@@ -137,7 +137,7 @@ export default function RootLayout({
               "sameAs": [
                 "https://github.com/pupetartist",
                 "https://www.linkedin.com/in/eduardlanda",
-                "https://x.com/anujainbatu"
+                "https://x.com/eduardlanda",
               ],
               "worksFor": {
                 "@type": "Organization",
