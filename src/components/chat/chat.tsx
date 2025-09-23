@@ -12,6 +12,7 @@ import ChatLanding from '@/components/chat/chat-landing';
 import ChatMessageContent from '@/components/chat/chat-message-content';
 import { SimplifiedChatView } from '@/components/chat/simple-chat-view';
 import { PresetReply } from '@/components/chat/preset-reply';
+import { presetReplies } from '@/lib/config-loader';
 import {
   ChatBubble,
   ChatBubbleMessage,
@@ -55,7 +56,7 @@ const Avatar = dynamic<AvatarProps>(
             <img
               src="/avatar.png"
               alt="Avatar"
-              className="h-full w-full object-cover rounded-full"
+              className="h-full w-full object-cover object-[center_top_-5%] scale-95 rounded-full"
             />
           </div>
         </div>
@@ -84,6 +85,7 @@ const Chat = () => {
     reply: string;
     tool: string;
   } | null>(null);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
   const {
     messages,
@@ -111,12 +113,37 @@ const Chat = () => {
       console.error('Chat error:', error.message, error.cause);
       
       // Handle specific error types
-      if (error.message?.includes('quota') || error.message?.includes('exceeded')) {
-        toast.error('API quota exceeded. Please try again later or contact Anuj for a demo.');
+      if (error.message?.includes('quota') || error.message?.includes('exceeded') || error.message?.includes('429')) {
+        // Show a friendly notification for quota issues
+        toast.error('⚠️ API Quota Exhausted! Free Gemini API limit reached. Please contact Anuj directly or use preset questions. Thank you for understanding! 🙏', {
+          duration: 6000, // Show for 6 seconds
+          style: {
+            background: '#fef3c7',
+            border: '1px solid #f59e0b',
+            color: '#92400e',
+            fontSize: '14px',
+            fontWeight: '500',
+          },
+        });
+        
+        // Set error message state for frontend display
+        setErrorMessage('quota_exhausted');
+        
+        // Try to add a chat bubble with the error message
+        try {
+          append({
+            role: 'assistant',
+            content: '⚠️ **API Quota Exhausted**\n\nFree Gemini API limit reached. Please contact Anuj directly or use preset questions below.',
+          });
+        } catch (appendError) {
+          console.error('Failed to append error message:', appendError);
+        }
       } else if (error.message?.includes('network')) {
         toast.error('Network error. Please check your connection and try again.');
+        setErrorMessage('Network error. Please check your connection and try again.');
       } else {
         toast.error(`Error: ${error.message}`);
+        setErrorMessage(`Error: ${error.message}`);
       }
     },
     onToolCall: (tool) => {
@@ -170,8 +197,36 @@ const Chat = () => {
   //@ts-ignore
   const submitQuery = (query) => {
     if (!query.trim() || isToolInProgress) return;
+    
+    // Clear any previous error message
+    setErrorMessage(null);
+    
+    // Check if this is a preset question first
+    if (presetReplies[query]) {
+      const preset = presetReplies[query];
+      setPresetReply({ question: query, reply: preset.reply, tool: preset.tool });
+      setLoadingSubmit(false);
+      return;
+    }
+    
     setLoadingSubmit(true);
     setPresetReply(null); // Clear any preset reply when submitting new query
+    append({
+      role: 'user',
+      content: query,
+    });
+  };
+
+  //@ts-ignore
+  const submitQueryToAI = (query) => {
+    if (!query.trim() || isToolInProgress) return;
+    
+    // Clear any previous error message
+    setErrorMessage(null);
+    
+    // Force AI response, bypass preset checking
+    setLoadingSubmit(true);
+    setPresetReply(null);
     append({
       role: 'user',
       content: query,
@@ -187,7 +242,7 @@ const Chat = () => {
   //@ts-ignore
   const handleGetAIResponse = (question, tool) => {
     setPresetReply(null);
-    submitQuery(question);
+    submitQueryToAI(question); // Use the new function that bypasses presets
   };
 
   useEffect(() => {
@@ -202,7 +257,7 @@ const Chat = () => {
   const onSubmit = (e) => {
     e.preventDefault();
     if (!input.trim() || isToolInProgress) return;
-    submitQuery(input);
+    submitQueryToAI(input); // User input should go directly to AI
     setInput('');
   };
 
@@ -213,7 +268,7 @@ const Chat = () => {
 
   // Check if this is the initial empty state (no messages)
   const isEmptyState =
-    !currentAIMessage && !latestUserMessage && !loadingSubmit && !presetReply;
+    !currentAIMessage && !latestUserMessage && !loadingSubmit && !presetReply && !errorMessage;
 
   // Calculate header height based on hasActiveTool
   const headerHeight = hasActiveTool ? 100 : 180;
@@ -290,6 +345,80 @@ const Chat = () => {
                   onClose={() => setPresetReply(null)}
                 />
               </div>
+            ) : errorMessage ? (
+              <motion.div
+                key="error"
+                {...MOTION_CONFIG}
+                className="px-4 pt-4"
+              >
+                <ChatBubble variant="received">
+                  <ChatBubbleMessage className="bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+                    <div className="space-y-4 p-4">
+                      <div className="flex items-center gap-3 mb-3">
+                        <div className="h-10 w-10 rounded-full bg-amber-500 flex items-center justify-center">
+                          <span className="text-white text-lg">⚠️</span>
+                        </div>
+                        <div>
+                          <h3 className="font-semibold text-amber-800 dark:text-amber-300 text-sm">
+                            API Quota Exhausted
+                          </h3>
+                          <p className="text-xs text-amber-600 dark:text-amber-400">
+                            Free Gemini API limit reached
+                          </p>
+                        </div>
+                      </div>
+                      
+                      <div className="text-sm text-amber-800 dark:text-amber-200 space-y-2">
+                        <p>
+                          Hi! I'm currently using the <strong>free version</strong> of Google's Gemini API, 
+                          and today's quota has been reached.
+                        </p>
+                        
+                        <div className="bg-amber-100 dark:bg-amber-900/30 p-3 rounded-lg mt-3">
+                          <p className="font-medium mb-2">What you can do:</p>
+                          <ul className="list-disc list-inside space-y-1 text-xs">
+                            <li>Contact me directly for a live demo</li>
+                            <li>Use the preset questions below for instant responses</li>
+                            <li>Come back tomorrow when the quota resets</li>
+                          </ul>
+                        </div>
+                      </div>
+                      
+                      <div className="flex gap-2 mt-4">
+                        <button
+                          onClick={() => {
+                            setErrorMessage(null);
+                            const preset = presetReplies["How can I reach you?"];
+                            if (preset) {
+                              setPresetReply({ 
+                                question: "How can I reach you?", 
+                                reply: preset.reply, 
+                                tool: preset.tool 
+                              });
+                            }
+                          }}
+                          className="px-4 py-2 bg-amber-500 text-white text-sm rounded-md hover:bg-amber-600 transition-colors font-medium"
+                        >
+                          Contact me
+                        </button>
+                        <button
+                          onClick={() => {
+                            setErrorMessage(null);
+                            window.location.href = '/';
+                          }}
+                          className="px-4 py-2 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 text-sm rounded-md hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors"
+                        >
+                          Use Presets
+                        </button>
+                      </div>
+                      
+                      <p className="text-xs text-amber-600 dark:text-amber-400 text-center mt-3">
+                        Thank you for your patience! 🙏
+                      </p>
+                    </div>
+                  </ChatBubbleMessage>
+                </ChatBubble>
+              </motion.div>
             ) : currentAIMessage ? (
               <div className="pb-4">
                 <SimplifiedChatView

@@ -1,0 +1,202 @@
+{
+  "personal": {
+    "name": "Eduardo Emiliano Landa Olanda",
+    "age": null,
+    "location": "Mexico City",
+    "title": "Tech Lead Engineer",
+    "email": "emilianolandare@gmail.com",
+    "phone": "(+52) 5545677770",
+    "handle": "@eduardlanda",
+    "bio": "A results-driven software engineering leader with over 10 years of experience building and scaling world-class products. I have a proven track record of success leading back-end and front-end development for high-growth technology companies, including guiding two Mexican unicorns—Konfio and Stori Card—and one soonicorn, Fondeadora, through critical growth phases.\nAs Stori Card’s 3rd engineer, I established the foundations for their core product and helped propel the company to become a fintech leader in Latin America. I excel at architecting scalable solutions, optimizing system performance, and ensuring reliability and security for mission-critical platforms.\nI am passionate about building products and platforms that improve people's lives through technology and innovation. I work analytically and strategically, with a keen eye for detail, to solve complex problems and drive transformational change. Let's have a conversation about how we can work together to achieve something great.",
+    "avatar": "/profile.jpeg",
+    "fallbackAvatar": "https://images.unsplash.com/photo-1610216705422-caa3fcb6d158?q=80&w=3560&auto=format&fit=crop&ixlib=rb-4.0.3"
+  },
+  "education": [
+    {
+      "degree": "Software Engineering",
+      "institution": "UNADM Facultad de Ingeniería",
+      "duration": "Aug 2016 – May 2020"
+    },
+    {
+      "degree": "Mechanical Engineering",
+      "institution": "UNAM Facultad de Ingeniería",
+      "duration": "Aug 2013 – May 2018"
+    },
+    {
+      "degree": "Deep Learning nano degree",
+      "institution": "Udacity",
+      "duration": "Sept 2018 – Dec 2018"
+    },
+    {
+      "degree": "Facebook Pythorch Challenge",
+      "institution": "Udacity",
+      "duration": "Jan 2018 – Sept 2018"
+    },
+    {
+      "degree": "Batch 12 Cinta Negra (Full Stack Code Camp 6 months)",
+      "institution": "Dev.f",
+      "duration": "Sept 2016 – Dec 2016"
+    },
+    {
+      "degree": "Batch 4 Cinta Roja (Back End Code Camp 6 months)",
+      "institution": "Dev.f",
+      "duration": "April 2014 – Sept 2014"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Mercado Libre",
+      "position": "Tech Lead Engineer",
+      "type": "Full-time",
+      "duration": "August 2023 – Present",
+      "description": "Led the migration of critical services from a third-party consultancy (Bright Sector, BRS) to Mercado Libre’s internal cloud infrastructure, ensuring security, scalability, and long-term maintainability.\n• Upgraded core services from legacy Java versions (7, 10, 11, 17) to modern Java 20/21, improving performance, stability, and developer productivity.\n• Contributed to the Search Backend, focusing on metadata, attribute classification, and category taxonomy to improve search relevance and user experience.\n• Designed and implemented large-scale Named Entity Recognition (NER) pipelines, evolving into a next-generation NER 2.0 system capable of handling millions of requests per minute.\n• Researched and integrated AI/ML solutions such as Embeddings, ChatGPT, and Vector AI into search infrastructure to enhance query understanding and semantic retrieval.\n• Extensively leveraged Google Cloud Storage (GCS) and Amazon Web Services (AWS) for distributed data processing and storage.",
+      "technologies": ["Java", "GCS", "AWS", "NER", "AI/ML"]
+    },
+    {
+      "company": "Keeta",
+      "position": "Staff Software Engineer (Contractor)",
+      "type": "Contractor",
+      "duration": "December 2022 – August 2023",
+      "description": "• Created a multi-factor authentication (MFA) system to enhance security and protect user data.\n• Added an elastic search layer to enable large text searches between users and transactions across multiple countries.\n• Contributed to the development of the REST API using Node.js and Express.js, enabling seamless integration with other systems and services.\n• Added data models using Prisma, streamlining data management and improving system performance.\n• Reviewed code from other team members, ensuring that all code adhered to best practices and was optimized for performance.",
+      "technologies": ["Node.js", "Express.js", "Prisma", "Elasticsearch", "MFA"]
+    },
+    {
+      "company": "Keeta",
+      "position": "Senior Software Engineer (Contractor)",
+      "type": "Contractor",
+      "duration": "October 2022 – December 2022",
+      "description": "• Design Architect and develop a global payments platform to safely teleport your money.\n• Implemented Galileo, and Currency Cloud APIs using Node.js to enable secure and efficient payments processing.\n• Implemented Twilio and Onfido APIs using Node.js to enable secure to enable secure and fast onboarding.\n• Deployed infrastructure using Pulumi, helping to ensure scalability, reliability, and security.",
+      "technologies": ["Node.js", "Pulumi", "Galileo API", "Currency Cloud API", "Twilio API", "Onfido API"]
+    },
+    {
+      "company": "Konfio",
+      "position": "Tech Lead Engineer",
+      "type": "Full-time",
+      "duration": "June 2022 – October 2022",
+      "description": "• Led the Cards team as the Lead Product Engineering Manager, overseeing the development and implementation of RESTful endpoints using Flask.\n• Played a key role in migrating some APIs to GraphQL and Apollo server, improving data management and enabling greater flexibility.\n• Define and execute a new Architecture Review Process to Engineering, Data, Security and Cloud teams. A framework to ensure that all architectural decisions align with the company's goals, principles and standards.\n• Innovated and improved the onboarding experience for working capital and loan products, ensuring that the process was streamlined and user-friendly.\n• Implemented conditional commit, a feature that helps to ensure data consistency and integrity, improving the reliability of the platform.\n• Developed micro frontend and monorepo structures, enabling faster and more efficient development and deployment of new features and updates.",
+      "technologies": ["Flask", "GraphQL", "Apollo Server"]
+    },
+    {
+      "company": "LYFT",
+      "position": "Software Engineer L5",
+      "type": "Full-time",
+      "duration": "September 2021 – June 2022",
+      "description": "• As an on-call engineer, provided critical technical support and troubleshooting to ensure the smooth operation of key systems and services.\n• Played a key role in developing an internal page for submitting claims related to accidents and insurance requests, using technologies such as React, Google Protocol Buffers, and TypeScript to improve efficiency and streamline processes.\n• Contributed to the development of a structured task and note listing system, using Elastic Search and DynamoDB to enable more efficient filtering and searching of data.\n• Added GraphQL endpoints in Flask, improving data management and enabling more efficient querying and analysis of data, which helped to drive better business decisions.\n• Created a tag system for tagging Lyft employees into tasks or notes, and a notification system to notify users when they were tagged in a task. This helped to improve communication and collaboration within the company, resulting in increased efficiency and productivity.",
+      "technologies": ["React", "Google Protocol Buffers", "TypeScript", "Elasticsearch", "DynamoDB", "Flask", "GraphQL"]
+    },
+    {
+      "company": "Fondeadora",
+      "position": "Tech Lead Engineer (Consultant)",
+      "type": "Consultant",
+      "duration": "October 2020 – September 2021",
+      "description": "• Contributed to the development of working capital and loan products, ensuring that they met user needs and complied with regulatory requirements.\n• Added Grafana and monitoring systems to the platform, enabling real-time monitoring and analysis of system performance and user behavior.\n• Provided technical guidance and leadership to the Cards team, ensuring that all solutions met user needs and complied with industry standards.\n• Led the development of Flask endpoints for transactions and card management, enabling seamless integration between different systems and services.\n• Contributed to the mission of freeing 82M+ Mexicans from nonexistent or inefficient banking services, by building a digital alternative to the traditional Mexican banking system.",
+      "technologies": ["Flask", "Grafana"]
+    },
+    {
+      "company": "Stori Card",
+      "position": "Tech Lead Engineer",
+      "type": "Full-time",
+      "duration": "January 2020 – September 2021",
+      "description": "• Led a team of 20 engineers as the Tech Lead for all engineers in Mexico, providing technical guidance and leadership to ensure that all solutions met user needs and complied with industry standards.\n• Managed three teams focused on cards, customer management, and onboarding, ensuring that all teams were aligned with the company's strategic goals and objectives.\n• Developed a statement generation process for the cards team that was able to generate 100 million statements in a few hours using AWS EMR with PySpark, S3, Hadoop, and PostgreSQL. The process included Lambda functions triggered by SQS and SNS.\n• Implemented a secure, idempotent, and fast transaction system for all money movement in the company, improving reliability and efficiency.\n• Led the cards team to create elegant code and innovative solutions, ensuring that all solutions were optimized for performance, scalability, and security.\n• Created a CRM in PHP and Vue.js for ticket and customer tracking, streamlining customer communication and improving customer satisfaction.\n• Developed a KYC process for the company, ensuring compliance with regulatory requirements and improving the overall security of the system.",
+      "technologies": ["AWS EMR", "PySpark", "S3", "Hadoop", "PostgreSQL", "Lambda", "SQS", "SNS", "PHP", "Vue.js"]
+    },
+    {
+      "company": "Stori Card",
+      "position": "Senior Full Stack Engineer",
+      "type": "Full-time",
+      "duration": "August 2019 – January 2020",
+      "description": "• Led the design and development of APIs, ETL & Batch jobs, database schema definitions, and microservices, ensuring that they were optimized for performance, security, and scalability.\n• Set up VPN, VPC, security groups, access roles, and permissions for the entire company, including setting up VPNs with partners. Developed an internal tool for moving files between Stori Cloud and partner clouds using SFTP, Direct Connect, and SCP.\n• Added Airflow to orchestrate different tasks and jobs, improving efficiency and streamlining processes. Integrated with Banxico and STP for Mexican SPEI money movements, enabling seamless data management and compliance.\n• Added processes to stamp and declare taxes using third-party companies, improving accuracy and compliance. Added step functions to calculate the bureau score of customers and integrated with credit bureau companies to get the score.\n• Integrated with payment processor companies, ensuring seamless processing of payments and transactions. Created a parser for fixed-width files and another parser for ISO 8583 files, improving data management and enabling more efficient parsing of data.",
+      "technologies": ["Airflow", "SFTP", "Direct Connect", "SCP"]
+    },
+    {
+      "company": "Credifranco",
+      "position": "Full Stack Developer",
+      "type": "Full-time",
+      "duration": "March 2019 – August 2019",
+      "description": "• Designed and developed a page for requesting loans in Vue.js, ensuring that it was user-friendly and optimized for performance.\n• Created an internal CRM for the company, improving communication and tracking of customer interactions and data.\n• Developed APIs in FastAPI with Python for calculating loans, ensuring that all calculations were accurate and efficient.\n• Created email templates and integrated them with AWS SES and Mailgun, ensuring that all emails were sent in a timely and professional manner.\n• Developed a message center system for sending communication in multiple formats, including SNS, WhatsApp, and email, improving communication and enhancing the overall customer experience.",
+      "technologies": ["Vue.js", "FastAPI", "Python", "AWS SES", "Mailgun", "SNS"]
+    },
+    {
+      "company": "Apli",
+      "position": "Full Stack Developer",
+      "type": "Full-time",
+      "duration": "May 2017 – March 2019",
+      "description": "• Developed a CRM system in React and Django, utilizing RESTful endpoints to manage shift requests, shift assignments, gig requests, and job postings for the company.\n• Collaborated with data science team to create APIs for retrieving a no-show score of a machine learning model to predict whether a user is likely to attend a job.\n• Implemented long-running jobs using Celery and Django, improving system efficiency and performance.\n• Helped migrate company services to a serverless architecture, improving scalability and reducing costs.\n• Created AJAX datatables for displaying users, jobs, and applicants, improving data visualization and ease of use.\n• Integrated Sentry for error handling, improving system reliability and identifying issues before they become critical.",
+      "technologies": ["React", "Django", "Celery", "Sentry"]
+    },
+    {
+      "company": "Coconutt",
+      "position": "Back End Developer",
+      "type": "Full-time",
+      "duration": "January 2017 - May 2017",
+      "description": "• Developed a Chatbot backend in Node.js, utilizing IBM Watson for Natural Language Processing implementation to enhance user interaction.\n• Migrated the system from Python 2 to Python 3, ensuring compatibility with latest libraries and improved system performance.\n• Migrated the system from Django 2 to Django 3, ensuring compatibility with latest libraries and improved system performance.\n• Designed and developed APIs and REST endpoints for the Chatbot in Express and Node.js, ensuring secure and efficient communication between the front-end and back-end systems.",
+      "technologies": ["Node.js", "IBM Watson", "Python", "Django", "Express.js"]
+    }
+  ],
+  "skills": {
+    "Front End": ["React.js", "Vue.js", "Next.js", "HTML", "CSS", "jQuery", "Bootstrap", "Bulma", "Ant Design", "Material-ui"],
+    "Back End": ["Python", "Django", "FastAPI", "Flask", "Typescript", "Node.js", "Express.js", "Java", "Spring", "C#"],
+    "Database": ["PostgreSQL", "MySQL", "Redshift", "DynamoDB", "MongoDB", "Elasticsearch", "Redis"],
+    "Cloud": ["AWS", "GCP"],
+    "Tools": ["Git", "Mercurial", "GPT"],
+    "CI/CD": ["Jenkins", "Pulumi", "terraform"],
+    "Other": ["GraphQL", "Apollo", "Google Protocol Buffers", "DGS", "IDL", "PySpark", "EMR", "Docker", "Airflow", "Kafka", "Kubernetes", "Presto", "Hive", "Hadoop", "Grafana", "Sentry", "PagerDuty", "Kibana"]
+  },
+  "projects": [
+    {
+      "title": "Student Ambassador at Mozilla",
+      "category": "Leadership",
+      "description": "My mission was to promote openness, innovation, and opportunity on the Web, and to raise awareness about the importance of open-source technology. Working with our global community, I collaborated with like-minded individuals to spread the word about the benefits of using Firefox and other open-source technologies. I was dedicated to promoting digital literacy and empowering individuals to take control of their online experiences. At my university, I worked tirelessly to educate my peers about the importance of open-source technology, and to inspire them to get involved in the open-source community. I was committed to making a positive impact on the Web and in the world, and to helping others do the same. Through my work as a Firefox Student Ambassador, I helped to build a more open, innovative, and inclusive Web for everyone.",
+      "date": "May 2016 – December 2016"
+    },
+    {
+      "title": "Google Student Ambassador in DESAFIO GAFE at Google",
+      "category": "Leadership",
+      "description": "As a Google Student Ambassador, my role was to act as a liaison between Google and my university, promoting awareness about Google's products and brand on campus. I worked with local Google teams to spread news about Google programs, events, and other opportunities, including competitions, training opportunities, and scholarships. I built relationships on campus with faculty and student groups on behalf of Google and tested new Google products and features. My main goal was to spread Google's goodwill to students on campus and contribute to the education of future leaders.",
+      "date": "August 2016 – May 2016"
+    },
+    {
+      "title": "Mentor in SOAFI (Student Society of the Faculty of Engineering)",
+      "category": "Mentorship",
+      "description": "We offer courses to high school students to support their entry into the top level. I offered courses to high school students to support their entry into top-level universities. I provided guidance and support to students as they prepared for their academic and professional futures.",
+      "date": "Spring 2014"
+    },
+    {
+      "title": "Mentor for Hack Fix IT at Google",
+      "category": "Mentorship",
+      "description": "Google Fixit event that seeks to bring women to technology. I was passionate about supporting women in their pursuit of technology careers. I collaborated with the Google Fixit event, which aimed to bring more women into technology through mentorship and community building. As a mentor in the program, I provided guidance and advice to women on the creation of technology projects, including Arduino and web development. I was dedicated to recognizing the achievements of women in technology and empowering them to reach their full potential.",
+      "date": "Fall 2014"
+    }
+  ],
+  "awards": [
+    {
+      "award": "Google Student Ambassador (GSA) UNAM",
+      "year": "2014"
+    },
+    {
+      "award": "1st Hack Mx Mexico City",
+      "year": "2015"
+    },
+    {
+      "award": "2nd Place on Facebook Hack (Mexico City)",
+      "year": null
+    },
+    {
+      "award": "2nd Hack for Equality",
+      "year": null
+    },
+    {
+      "award": "2nd Master of Code Mexico City",
+      "year": "2015"
+    }
+  ],
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/eduardlanda",
+    "github": "",
+    "twitter": "",
+    "kaggle": "",
+    "leetcode": "",
+    "fiverr": "",
+    "portfolio": ""
+  }
+}
