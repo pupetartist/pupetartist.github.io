@@ -51,7 +51,7 @@ Examples of behavior that contributes to creating a positive environment include
    ```
 3. **Add the original repository** as upstream:
    ```bash
-   git remote add upstream https://github.com/anujjainbatu/portfolio.git
+   git remote add upstream https://github.com/pupetartist/pupetartist.github.io.git
    ```
 4. **Install dependencies**:
    ```bash
@@ -323,9 +323,9 @@ We use [Semantic Versioning](https://semver.org/):
 
 ### Getting Help
 
-- 💬 [GitHub Discussions](https://github.com/anujjainbatu/portfolio/discussions)
-- 🐛 [Issues](https://github.com/anujjainbatu/portfolio/issues)
-- 📧 Email: anujjainbatu@gmail.com
+- 💬 [GitHub Discussions](https://github.com/pupetartist/pupetartist.github.io/discussions)
+- 🐛 [Issues](https://github.com/pupetartist/pupetartist.github.io/issues)
+- 📧 Email: emilianolandare@gmail.com
 
 ### Recognition
 
@@ -336,7 +336,7 @@ Contributors will be:
 
 ### Code of Conduct Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the project team at anujjainbatu@gmail.com.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the project team at emilianolandare@gmail.com.
 
 ---
 

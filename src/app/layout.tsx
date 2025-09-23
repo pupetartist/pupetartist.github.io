@@ -14,12 +14,12 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Anuj Jain - Full-stack Python Developer & AI Engineer | Professional Portfolio",
-    template: "%s | Anuj Jain Portfolio"
+    default: "Eduardo Emiliano Landa Olanda - Tech Lead Engineer | Professional Portfolio",
+    template: "%s | Eduardo Emiliano Landa Olanda Portfolio"
   },
-  description: "Professional portfolio of Anuj Jain - Full-stack Python Developer & AI Engineer. SIH 2025 Finalist showcasing 25+ automation projects, IoT systems, and AI-powered solutions. Available for internships.",
+  description: "Professional portfolio of Eduardo Emiliano Landa Olanda - Tech Lead Engineer. SIH 2025 Finalist showcasing 25+ automation projects, IoT systems, and AI-powered solutions. Available for internships.",
   keywords: [
-    "Anuj Jain",
+    "Eduardo Emiliano Landa Olanda",
     "Full-stack Developer", 
     "Python Developer",
     "AI Engineer",
@@ -47,12 +47,12 @@ export const metadata: Metadata = {
   ],
   authors: [
     {
-      name: "Anuj Jain",
-      url: "https://portfolio.anujjainbatu.tech/",
+      name: "Eduardo Emiliano Landa Olanda",
+      url: "https://pupetartist.github.io",
     },
   ],
-  creator: "Anuj Jain",
-  publisher: "Anuj Jain",
+  creator: "Eduardo Emiliano Landa Olanda",
+  publisher: "Eduardo Emiliano Landa Olanda",
   robots: {
     index: true,
     follow: true,
@@ -67,29 +67,29 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://portfolio.anujjainbatu.tech/",
-    title: "Anuj Jain - Full-stack Python Developer & AI Engineer | Professional Portfolio",
+    url: "https://pupetartist.github.io",
+    title: "Eduardo Emiliano Landa Olanda - Tech Lead Engineer | Professional Portfolio",
     description: "Professional portfolio showcasing AI-powered projects, IoT systems, and full-stack development. SIH 2025 Finalist with 25+ automation projects. Available for internships.",
-    siteName: "Anuj Jain Portfolio",
+    siteName: "Eduardo Emiliano Landa Olanda Portfolio",
     images: [
       {
-        url: "https://portfolio.anujjainbatu.tech/portfolio.png",
+        url: "https://pupetartist.github.ioportfolio.png",
         width: 1200,
         height: 630,
-        alt: "Anuj Jain - Professional Portfolio with AI Chatbot",
+        alt: "Eduardo Emiliano Landa Olanda - Professional Portfolio with AI Chatbot",
         type: "image/png",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Anuj Jain - Full-stack Python Developer & AI Engineer",
+    title: "Eduardo Emiliano Landa Olanda - Tech Lead Engineer",
     description: "Professional portfolio showcasing AI projects, IoT systems, and automation solutions. SIH 2025 Finalist available for internships.",
     creator: "@anujainbatu",
     site: "@anujainbatu",
     images: [{
-      url: "https://portfolio.anujjainbatu.tech/portfolio.png",
-      alt: "Anuj Jain Professional Portfolio"
+      url: "https://pupetartist.github.ioportfolio.png",
+      alt: "Eduardo Emiliano Landa Olanda Professional Portfolio"
     }],
   },
   icons: {
@@ -104,7 +104,7 @@ export const metadata: Metadata = {
   },
   manifest: "/manifest.json",
   alternates: {
-    canonical: "https://portfolio.anujjainbatu.tech/",
+    canonical: "https://pupetartist.github.io",
   },
   category: "technology",
   classification: "Portfolio Website",
@@ -123,20 +123,20 @@ export default function RootLayout({
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="canonical" href="https://portfolio.anujjainbatu.tech/" />
+        <link rel="canonical" href="https://pupetartist.github.io" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              "name": "Anuj Jain",
-              "jobTitle": "Full-stack Python Developer & AI Engineer",
-              "url": "https://portfolio.anujjainbatu.tech/",
-              "image": "https://portfolio.anujjainbatu.tech/profile.jpeg",
+              "name": "Eduardo Emiliano Landa Olanda",
+              "jobTitle": "Tech Lead Engineer",
+              "url": "https://pupetartist.github.io",
+              "image": "https://pupetartist.github.ioprofile.jpeg",
               "sameAs": [
-                "https://github.com/anujjainbatu",
-                "https://linkedin.com/in/anujjainbatu",
+                "https://github.com/pupetartist",
+                "https://www.linkedin.com/in/eduardlanda",
                 "https://x.com/anujainbatu"
               ],
               "worksFor": {
@@ -156,7 +156,7 @@ export default function RootLayout({
                 "Automation",
                 "Full Stack Development"
               ],
-              "description": "Full-stack Python Developer & AI Engineer with expertise in building AI-powered solutions, IoT systems, and automation tools. SIH 2025 Finalist with 25+ delivered projects."
+              "description": "Tech Lead Engineer with expertise in building AI-powered solutions, IoT systems, and automation tools. SIH 2025 Finalist with 25+ delivered projects."
             })
           }}
         />

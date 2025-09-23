@@ -21,10 +21,10 @@ MIT License details including:
 
 ## 🚀 Quick Links
 
-- **Main Repository**: [GitHub](https://github.com/anujjainbatu/portfolio)
-- **Live Demo**: [Portfolio Demo](https://portfolio.anujjainbatu.tech/)
-- **Issues**: [Report Bugs](https://github.com/anujjainbatu/portfolio/issues)
-- **Discussions**: [Community Forum](https://github.com/anujjainbatu/portfolio/discussions)
+- **Main Repository**: [GitHub](https://github.com/pupetartist/pupetartist.github.io)
+- **Live Demo**: [Portfolio Demo](https://pupetartist.github.io)
+- **Issues**: [Report Bugs](https://github.com/pupetartist/pupetartist.github.io/issues)
+- **Discussions**: [Community Forum](https://github.com/pupetartist/pupetartist.github.io/discussions)
 
 ## 📖 Additional Resources
 
@@ -48,12 +48,12 @@ MIT License details including:
 ## 🆘 Getting Help
 
 ### Community Support
-- 💬 [GitHub Discussions](https://github.com/anujjainbatu/portfolio/discussions) - Community Q&A
-- 🐛 [GitHub Issues](https://github.com/anujjainbatu/portfolio/issues) - Bug reports and feature requests
+- 💬 [GitHub Discussions](https://github.com/pupetartist/pupetartist.github.io/discussions) - Community Q&A
+- 🐛 [GitHub Issues](https://github.com/pupetartist/pupetartist.github.io/issues) - Bug reports and feature requests
 
 ### Direct Contact
-- 📧 **Email**: anujjainbatu@gmail.com
-- 🐦 **Twitter**: [@anujjainbatu](https://twitter.com/anujjainbatu)
+- 📧 **Email**: emilianolandare@gmail.com
+- 🐦 **Twitter**: [@eduardlanda](https://twitter.com/eduardlanda)
 
 ## 🔄 Documentation Updates
 
